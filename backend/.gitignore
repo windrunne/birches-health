@@ -1,0 +1,11 @@
+# Build artifacts
+dist/
+*.tsbuildinfo
+
+# Runtime data storage
+data/
+
+# Local environment
+.env
+.env.*
+!.env.example
